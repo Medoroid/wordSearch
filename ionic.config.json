@@ -1,0 +1,7 @@
+{
+  "name": "Word Search",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
